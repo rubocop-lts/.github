@@ -4,35 +4,40 @@
 
 [![Ruby Users Forum][ruby-forum-img]][ruby-forum]
 [![Live Chat on Discord][discord-img]][discord]
-[![Liberapay Patrons][liberapay-img]][liberapay]
-[![Sponsor Me on Github][sponsor-img]][sponsor]
 
 RuboCop LTS is a family of Ruby linting configuration gems tuned for projects that support old and new Ruby versions at the same time.
 
 The stack distills long-running Ruby maintenance experience into per-Ruby-version rulesets so library maintainers can upgrade lint tooling without accidentally dropping compatibility for EOL Rubies. See the intro [blog post](https://dev.to/pboling/rubocop-ruby-matrix-gems-nj) and the [project site](https://rubocop-lts.gitlab.io).
 
+## Community And Support
+
 For support, release coordination, and maintenance questions, use [Ruby Users Forum][ruby-forum] or [Discord][discord].
+
+### Financial Support
+
+Support RuboCop LTS through [Open Collective][fund],
+[GitHub Sponsors][sponsor], or [Liberapay][liberapay].
 
 ## Projects
 
-| Project | Description | Downloads | Current CI |
-| --- | --- | --- | --- |
-| [rubocop-lts](https://github.com/rubocop-lts/rubocop-lts) | Shared RuboCop, Standard, Betterlint, and gradual linting rules. | [![rubocop-lts][rd-rubocop-lts-img]][rd-rubocop-lts] | [![Current][ci-rubocop-lts-img]][ci-rubocop-lts] |
-| [rubocop-lts-rspec](https://github.com/rubocop-lts/rubocop-lts-rspec) | RSpec RuboCop configs tuned by supported Ruby version. | [![rubocop-lts-rspec][rd-rubocop-lts-rspec-img]][rd-rubocop-lts-rspec] | [![Current][ci-rubocop-lts-rspec-img]][ci-rubocop-lts-rspec] |
-| [standard-rubocop-lts](https://github.com/rubocop-lts/standard-rubocop-lts) | Standard Ruby configs extended with RuboCop LTS compatibility. | [![standard-rubocop-lts][rd-standard-rubocop-lts-img]][rd-standard-rubocop-lts] | [![Current][ci-standard-rubocop-lts-img]][ci-standard-rubocop-lts] |
-| [rubocop-ruby1_8](https://github.com/rubocop-lts/rubocop-ruby1_8) | RuboCop configuration package for Ruby 1.8 compatibility. | [![rubocop-ruby1_8][rd-rubocop-ruby1-8-img]][rd-rubocop-ruby1-8] | [![Current][ci-rubocop-ruby1-8-img]][ci-rubocop-ruby1-8] |
-| [rubocop-ruby1_9](https://github.com/rubocop-lts/rubocop-ruby1_9) | RuboCop configuration package for Ruby 1.9 compatibility. | [![rubocop-ruby1_9][rd-rubocop-ruby1-9-img]][rd-rubocop-ruby1-9] | [![Current][ci-rubocop-ruby1-9-img]][ci-rubocop-ruby1-9] |
-| [rubocop-ruby2_0](https://github.com/rubocop-lts/rubocop-ruby2_0) | RuboCop configuration package for Ruby 2.0 compatibility. | [![rubocop-ruby2_0][rd-rubocop-ruby2-0-img]][rd-rubocop-ruby2-0] | [![Current][ci-rubocop-ruby2-0-img]][ci-rubocop-ruby2-0] |
-| [rubocop-ruby2_1](https://github.com/rubocop-lts/rubocop-ruby2_1) | RuboCop configuration package for Ruby 2.1 compatibility. | [![rubocop-ruby2_1][rd-rubocop-ruby2-1-img]][rd-rubocop-ruby2-1] | [![Current][ci-rubocop-ruby2-1-img]][ci-rubocop-ruby2-1] |
-| [rubocop-ruby2_2](https://github.com/rubocop-lts/rubocop-ruby2_2) | RuboCop configuration package for Ruby 2.2 compatibility. | [![rubocop-ruby2_2][rd-rubocop-ruby2-2-img]][rd-rubocop-ruby2-2] | [![Current][ci-rubocop-ruby2-2-img]][ci-rubocop-ruby2-2] |
-| [rubocop-ruby2_3](https://github.com/rubocop-lts/rubocop-ruby2_3) | RuboCop configuration package for Ruby 2.3 compatibility. | [![rubocop-ruby2_3][rd-rubocop-ruby2-3-img]][rd-rubocop-ruby2-3] | [![Current][ci-rubocop-ruby2-3-img]][ci-rubocop-ruby2-3] |
-| [rubocop-ruby2_4](https://github.com/rubocop-lts/rubocop-ruby2_4) | RuboCop configuration package for Ruby 2.4 compatibility. | [![rubocop-ruby2_4][rd-rubocop-ruby2-4-img]][rd-rubocop-ruby2-4] | [![Current][ci-rubocop-ruby2-4-img]][ci-rubocop-ruby2-4] |
-| [rubocop-ruby2_5](https://github.com/rubocop-lts/rubocop-ruby2_5) | RuboCop configuration package for Ruby 2.5 compatibility. | [![rubocop-ruby2_5][rd-rubocop-ruby2-5-img]][rd-rubocop-ruby2-5] | [![Current][ci-rubocop-ruby2-5-img]][ci-rubocop-ruby2-5] |
-| [rubocop-ruby2_6](https://github.com/rubocop-lts/rubocop-ruby2_6) | RuboCop configuration package for Ruby 2.6 compatibility. | [![rubocop-ruby2_6][rd-rubocop-ruby2-6-img]][rd-rubocop-ruby2-6] | [![Current][ci-rubocop-ruby2-6-img]][ci-rubocop-ruby2-6] |
-| [rubocop-ruby2_7](https://github.com/rubocop-lts/rubocop-ruby2_7) | RuboCop configuration package for Ruby 2.7 compatibility. | [![rubocop-ruby2_7][rd-rubocop-ruby2-7-img]][rd-rubocop-ruby2-7] | [![Current][ci-rubocop-ruby2-7-img]][ci-rubocop-ruby2-7] |
-| [rubocop-ruby3_0](https://github.com/rubocop-lts/rubocop-ruby3_0) | RuboCop configuration package for Ruby 3.0 compatibility. | [![rubocop-ruby3_0][rd-rubocop-ruby3-0-img]][rd-rubocop-ruby3-0] | [![Current][ci-rubocop-ruby3-0-img]][ci-rubocop-ruby3-0] |
-| [rubocop-ruby3_1](https://github.com/rubocop-lts/rubocop-ruby3_1) | RuboCop configuration package for Ruby 3.1 compatibility. | [![rubocop-ruby3_1][rd-rubocop-ruby3-1-img]][rd-rubocop-ruby3-1] | [![Current][ci-rubocop-ruby3-1-img]][ci-rubocop-ruby3-1] |
-| [rubocop-ruby3_2](https://github.com/rubocop-lts/rubocop-ruby3_2) | RuboCop configuration package for Ruby 3.2 compatibility. | [![rubocop-ruby3_2][rd-rubocop-ruby3-2-img]][rd-rubocop-ruby3-2] | [![Current][ci-rubocop-ruby3-2-img]][ci-rubocop-ruby3-2] |
+| Project | Description | Downloads | Current CI | Funding |
+| --- | --- | --- | --- | --- |
+| [rubocop-lts](https://github.com/rubocop-lts/rubocop-lts) | Shared RuboCop, Standard, Betterlint, and gradual linting rules. | [![rubocop-lts][rd-rubocop-lts-img]][rd-rubocop-lts] | [![Current][ci-rubocop-lts-img]][ci-rubocop-lts] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [rubocop-lts-rspec](https://github.com/rubocop-lts/rubocop-lts-rspec) | RSpec RuboCop configs tuned by supported Ruby version. | [![rubocop-lts-rspec][rd-rubocop-lts-rspec-img]][rd-rubocop-lts-rspec] | [![Current][ci-rubocop-lts-rspec-img]][ci-rubocop-lts-rspec] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [standard-rubocop-lts](https://github.com/rubocop-lts/standard-rubocop-lts) | Standard Ruby configs extended with RuboCop LTS compatibility. | [![standard-rubocop-lts][rd-standard-rubocop-lts-img]][rd-standard-rubocop-lts] | [![Current][ci-standard-rubocop-lts-img]][ci-standard-rubocop-lts] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [rubocop-ruby1_8](https://github.com/rubocop-lts/rubocop-ruby1_8) | RuboCop configuration package for Ruby 1.8 compatibility. | [![rubocop-ruby1_8][rd-rubocop-ruby1-8-img]][rd-rubocop-ruby1-8] | [![Current][ci-rubocop-ruby1-8-img]][ci-rubocop-ruby1-8] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [rubocop-ruby1_9](https://github.com/rubocop-lts/rubocop-ruby1_9) | RuboCop configuration package for Ruby 1.9 compatibility. | [![rubocop-ruby1_9][rd-rubocop-ruby1-9-img]][rd-rubocop-ruby1-9] | [![Current][ci-rubocop-ruby1-9-img]][ci-rubocop-ruby1-9] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [rubocop-ruby2_0](https://github.com/rubocop-lts/rubocop-ruby2_0) | RuboCop configuration package for Ruby 2.0 compatibility. | [![rubocop-ruby2_0][rd-rubocop-ruby2-0-img]][rd-rubocop-ruby2-0] | [![Current][ci-rubocop-ruby2-0-img]][ci-rubocop-ruby2-0] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [rubocop-ruby2_1](https://github.com/rubocop-lts/rubocop-ruby2_1) | RuboCop configuration package for Ruby 2.1 compatibility. | [![rubocop-ruby2_1][rd-rubocop-ruby2-1-img]][rd-rubocop-ruby2-1] | [![Current][ci-rubocop-ruby2-1-img]][ci-rubocop-ruby2-1] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [rubocop-ruby2_2](https://github.com/rubocop-lts/rubocop-ruby2_2) | RuboCop configuration package for Ruby 2.2 compatibility. | [![rubocop-ruby2_2][rd-rubocop-ruby2-2-img]][rd-rubocop-ruby2-2] | [![Current][ci-rubocop-ruby2-2-img]][ci-rubocop-ruby2-2] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [rubocop-ruby2_3](https://github.com/rubocop-lts/rubocop-ruby2_3) | RuboCop configuration package for Ruby 2.3 compatibility. | [![rubocop-ruby2_3][rd-rubocop-ruby2-3-img]][rd-rubocop-ruby2-3] | [![Current][ci-rubocop-ruby2-3-img]][ci-rubocop-ruby2-3] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [rubocop-ruby2_4](https://github.com/rubocop-lts/rubocop-ruby2_4) | RuboCop configuration package for Ruby 2.4 compatibility. | [![rubocop-ruby2_4][rd-rubocop-ruby2-4-img]][rd-rubocop-ruby2-4] | [![Current][ci-rubocop-ruby2-4-img]][ci-rubocop-ruby2-4] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [rubocop-ruby2_5](https://github.com/rubocop-lts/rubocop-ruby2_5) | RuboCop configuration package for Ruby 2.5 compatibility. | [![rubocop-ruby2_5][rd-rubocop-ruby2-5-img]][rd-rubocop-ruby2-5] | [![Current][ci-rubocop-ruby2-5-img]][ci-rubocop-ruby2-5] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [rubocop-ruby2_6](https://github.com/rubocop-lts/rubocop-ruby2_6) | RuboCop configuration package for Ruby 2.6 compatibility. | [![rubocop-ruby2_6][rd-rubocop-ruby2-6-img]][rd-rubocop-ruby2-6] | [![Current][ci-rubocop-ruby2-6-img]][ci-rubocop-ruby2-6] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [rubocop-ruby2_7](https://github.com/rubocop-lts/rubocop-ruby2_7) | RuboCop configuration package for Ruby 2.7 compatibility. | [![rubocop-ruby2_7][rd-rubocop-ruby2-7-img]][rd-rubocop-ruby2-7] | [![Current][ci-rubocop-ruby2-7-img]][ci-rubocop-ruby2-7] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [rubocop-ruby3_0](https://github.com/rubocop-lts/rubocop-ruby3_0) | RuboCop configuration package for Ruby 3.0 compatibility. | [![rubocop-ruby3_0][rd-rubocop-ruby3-0-img]][rd-rubocop-ruby3-0] | [![Current][ci-rubocop-ruby3-0-img]][ci-rubocop-ruby3-0] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [rubocop-ruby3_1](https://github.com/rubocop-lts/rubocop-ruby3_1) | RuboCop configuration package for Ruby 3.1 compatibility. | [![rubocop-ruby3_1][rd-rubocop-ruby3-1-img]][rd-rubocop-ruby3-1] | [![Current][ci-rubocop-ruby3-1-img]][ci-rubocop-ruby3-1] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [rubocop-ruby3_2](https://github.com/rubocop-lts/rubocop-ruby3_2) | RuboCop configuration package for Ruby 3.2 compatibility. | [![rubocop-ruby3_2][rd-rubocop-ruby3-2-img]][rd-rubocop-ruby3-2] | [![Current][ci-rubocop-ruby3-2-img]][ci-rubocop-ruby3-2] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 
 We've moved! GitHub's Copilot has [kicked open source](https://github.com/ghexit) developers [in the teeth](https://gitlab.com/upend/github/evac-guide), so our new home is on GitLab.
 
@@ -40,9 +45,8 @@ We've moved! GitHub's Copilot has [kicked open source](https://github.com/ghexit
 [ruby-forum-img]: https://img.shields.io/discourse/topics?server=https%3A%2F%2Fwww.rubyforum.org&style=flat&logo=discourse&label=Ruby%20Users%20Forum
 [discord]: https://discord.gg/3qme4XHNKN
 [discord-img]: https://raster.shields.io/discord/1373797679469170758?style=flat&logo=discord&label=Discord
-[liberapay-img]: https://img.shields.io/liberapay/patrons/pboling.svg?logo=liberapay
+[fund]: https://opencollective.com/rubocop-lts
 [liberapay]: https://liberapay.com/pboling/donate
-[sponsor-img]: https://img.shields.io/badge/Sponsor_Me!-pboling.svg?style=social&logo=github
 [sponsor]: https://github.com/sponsors/pboling
 [rd-rubocop-lts]: https://bestgems.org/gems/rubocop-lts
 [rd-rubocop-lts-img]: https://img.shields.io/gem/rd/rubocop-lts.svg
