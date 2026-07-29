@@ -39,8 +39,6 @@ Support RuboCop LTS through [Open Collective][fund],
 | [rubocop-ruby3_1](https://github.com/rubocop-lts/rubocop-ruby3_1) | RuboCop configuration package for Ruby 3.1 compatibility. | [![rubocop-ruby3_1][rd-rubocop-ruby3-1-img]][rd-rubocop-ruby3-1] | [![Current][ci-rubocop-ruby3-1-img]][ci-rubocop-ruby3-1] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 | [rubocop-ruby3_2](https://github.com/rubocop-lts/rubocop-ruby3_2) | RuboCop configuration package for Ruby 3.2 compatibility. | [![rubocop-ruby3_2][rd-rubocop-ruby3-2-img]][rd-rubocop-ruby3-2] | [![Current][ci-rubocop-ruby3-2-img]][ci-rubocop-ruby3-2] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 
-We've moved! GitHub's Copilot has [kicked open source](https://github.com/ghexit) developers [in the teeth](https://gitlab.com/upend/github/evac-guide), so our new home is on GitLab.
-
 [ruby-forum]: https://www.rubyforum.org/tag/rubocop-lts
 [ruby-forum-img]: https://img.shields.io/discourse/topics?server=https%3A%2F%2Fwww.rubyforum.org&style=flat&logo=discourse&label=Ruby%20Users%20Forum
 [discord]: https://discord.gg/3qme4XHNKN
