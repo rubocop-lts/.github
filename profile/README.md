@@ -25,6 +25,7 @@ Support RuboCop LTS through [Open Collective][fund],
 | [rubocop-lts](https://github.com/rubocop-lts/rubocop-lts) | Shared RuboCop, Standard, Betterlint, and gradual linting rules. | [![rubocop-lts][rd-rubocop-lts-img]][rd-rubocop-lts] | [![Current][ci-rubocop-lts-img]][ci-rubocop-lts] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 | [rubocop-lts-rspec](https://github.com/rubocop-lts/rubocop-lts-rspec) | RSpec RuboCop configs tuned by supported Ruby version. | [![rubocop-lts-rspec][rd-rubocop-lts-rspec-img]][rd-rubocop-lts-rspec] | [![Current][ci-rubocop-lts-rspec-img]][ci-rubocop-lts-rspec] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 | [standard-rubocop-lts](https://github.com/rubocop-lts/standard-rubocop-lts) | Standard Ruby configs extended with RuboCop LTS compatibility. | [![standard-rubocop-lts][rd-standard-rubocop-lts-img]][rd-standard-rubocop-lts] | [![Current][ci-standard-rubocop-lts-img]][ci-standard-rubocop-lts] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [rubocop-lts-ruby](https://github.com/rubocop-lts/rubocop-lts-ruby) | Std-lib gating cops for each version of Ruby. | [![rubocop-lts-ruby][rd-rubocop-lts-ruby-img]][rd-rubocop-lts-ruby] | [![Current][ci-rubocop-lts-ruby-img]][ci-rubocop-lts-ruby] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 | [rubocop-ruby1_8](https://github.com/rubocop-lts/rubocop-ruby1_8) | RuboCop configuration package for Ruby 1.8 compatibility. | [![rubocop-ruby1_8][rd-rubocop-ruby1-8-img]][rd-rubocop-ruby1-8] | [![Current][ci-rubocop-ruby1-8-img]][ci-rubocop-ruby1-8] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 | [rubocop-ruby1_9](https://github.com/rubocop-lts/rubocop-ruby1_9) | RuboCop configuration package for Ruby 1.9 compatibility. | [![rubocop-ruby1_9][rd-rubocop-ruby1-9-img]][rd-rubocop-ruby1-9] | [![Current][ci-rubocop-ruby1-9-img]][ci-rubocop-ruby1-9] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 | [rubocop-ruby2_0](https://github.com/rubocop-lts/rubocop-ruby2_0) | RuboCop configuration package for Ruby 2.0 compatibility. | [![rubocop-ruby2_0][rd-rubocop-ruby2-0-img]][rd-rubocop-ruby2-0] | [![Current][ci-rubocop-ruby2-0-img]][ci-rubocop-ruby2-0] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
@@ -58,6 +59,10 @@ Support RuboCop LTS through [Open Collective][fund],
 [rd-standard-rubocop-lts-img]: https://img.shields.io/gem/rd/standard-rubocop-lts.svg
 [ci-standard-rubocop-lts]: https://github.com/rubocop-lts/standard-rubocop-lts/actions/workflows/current.yml
 [ci-standard-rubocop-lts-img]: https://github.com/rubocop-lts/standard-rubocop-lts/actions/workflows/current.yml/badge.svg
+[rd-rubocop-lts-ruby]: https://bestgems.org/gems/rubocop-lts-ruby
+[rd-rubocop-lts-ruby-img]: https://img.shields.io/gem/rd/rubocop-lts-ruby.svg
+[ci-rubocop-lts-ruby]: https://github.com/rubocop-lts/rubocop-lts-ruby/actions/workflows/current.yml
+[ci-rubocop-lts-ruby-img]: https://github.com/rubocop-lts/rubocop-lts-ruby/actions/workflows/current.yml/badge.svg
 [rd-rubocop-ruby1-8]: https://bestgems.org/gems/rubocop-ruby1_8
 [rd-rubocop-ruby1-8-img]: https://img.shields.io/gem/rd/rubocop-ruby1_8.svg
 [ci-rubocop-ruby1-8]: https://github.com/rubocop-lts/rubocop-ruby1_8/actions/workflows/current.yml
