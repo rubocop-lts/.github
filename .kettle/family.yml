@@ -1,0 +1,103 @@
+family:
+  name: rubocop-lts
+  mode: sibling_repos
+  local_path_env: RUBOCOP_LTS_DEV
+
+template:
+  local_env:
+    STRUCTUREDMERGE_DEV: "{{config_root}}/../structuredmerge/ruby/gems"
+    STRUCTUREDMERGE_CORE_DEV: "{{config_root}}/../structuredmerge/structuredmerge"
+    KETTLE_DEV_DEV: "{{config_root}}/../kettle-dev"
+  normalize_lockfiles: true
+  normalize_lockfiles_command: bundle update nomono
+
+members:
+  roots:
+    - rubocop-lts-ruby
+    - standard-rubocop-lts
+    - rubocop-ruby1_8
+    - rubocop-ruby1_9
+    - rubocop-ruby2_0
+    - rubocop-ruby2_1
+    - rubocop-ruby2_2
+    - rubocop-ruby2_3
+    - rubocop-ruby2_4
+    - rubocop-ruby2_5
+    - rubocop-ruby2_6
+    - rubocop-ruby2_7
+    - rubocop-ruby3_0
+    - rubocop-ruby3_1
+    - rubocop-ruby3_2
+    - rubocop-lts
+    - rubocop-lts-rspec
+  order:
+    mode: dependency
+    hints:
+      - rubocop-lts-ruby
+      - standard-rubocop-lts
+      - rubocop-ruby1_8
+      - rubocop-ruby1_9
+      - rubocop-ruby2_0
+      - rubocop-ruby2_1
+      - rubocop-ruby2_2
+      - rubocop-ruby2_3
+      - rubocop-ruby2_4
+      - rubocop-ruby2_5
+      - rubocop-ruby2_6
+      - rubocop-ruby2_7
+      - rubocop-ruby3_0
+      - rubocop-ruby3_1
+      - rubocop-ruby3_2
+      - rubocop-lts
+      - rubocop-lts-rspec
+
+release:
+  graph_contract: registry_only
+  branch_target_graph_contract: branch_terminal
+  waves:
+    - [rubocop-lts-ruby, rubocop-lts-rspec]
+    - [standard-rubocop-lts]
+    - [rubocop-ruby1_8, rubocop-ruby1_9, rubocop-ruby2_0, rubocop-ruby2_1, rubocop-ruby2_2, rubocop-ruby2_3, rubocop-ruby2_4, rubocop-ruby2_5, rubocop-ruby2_6, rubocop-ruby2_7, rubocop-ruby3_0, rubocop-ruby3_1, rubocop-ruby3_2]
+    - [rubocop-lts]
+  normalize_lockfiles: true
+  normalize_lockfiles_command: bundle update nomono
+  member_target_branches:
+    rubocop-lts:
+      - r1_8-even-v0
+      - r1_9-even-v2
+      - r2_0-even-v4
+      - r2_1-even-v6
+      - r2_2-even-v8
+      - r2_3-even-v10
+      - r2_4-even-v12
+      - r2_5-even-v14
+      - r2_6-even-v16
+      - r2_7-even-v18
+      - r3_0-even-v20
+      - r3_1-even-v22
+      - r3_2-even-v24
+      - main
+
+pre_release:
+  image_url_skip_patterns:
+    - https://img.shields.io/*
+
+# Branch dependencies: maps dep_member -> branch -> dependent_member
+# Used during templating to exclude reverse dependencies from local_gems
+# when the dep_member's version on that branch doesn't satisfy the member's requirement.
+branch_dependencies:
+  rubocop-lts:
+    r1_8-even-v0: rubocop-ruby1_8
+    r1_9-even-v2: rubocop-ruby1_9
+    r2_0-even-v4: rubocop-ruby2_0
+    r2_1-even-v6: rubocop-ruby2_1
+    r2_2-even-v8: rubocop-ruby2_2
+    r2_3-even-v10: rubocop-ruby2_3
+    r2_4-even-v12: rubocop-ruby2_4
+    r2_5-even-v14: rubocop-ruby2_5
+    r2_6-even-v16: rubocop-ruby2_6
+    r2_7-even-v18: rubocop-ruby2_7
+    r3_0-even-v20: rubocop-ruby3_0
+    r3_1-even-v22: rubocop-ruby3_1
+    r3_2-even-v24: rubocop-ruby3_2
+    main: rubocop-ruby3_2
