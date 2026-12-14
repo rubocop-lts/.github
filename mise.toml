@@ -4,6 +4,11 @@
 [env]
 KJ_RUBYFORUM_FAMILY_TAG = "rubocop-lts"
 FORGE_ORG = "rubocop-lts"
+# Templating values: ENV is the top of kettle-jem's config stack
+# (ENV > member .structuredmerge/kettle-jem.yml > template defaults).
+# To change a templated value for every member, change it here and run
+# `mise run template`. Values stored in member kettle-jem.yml files are
+# fallbacks only; a member's own mise.toml env overrides this file.
 KJ_GH_USER = "pboling"
 KJ_GL_USER = "pboling"
 KJ_CB_USER = "pboling"
