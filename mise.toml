@@ -27,6 +27,10 @@ KJ_AUTHOR_GIVEN_NAMES = "Peter H."
 KJ_AUTHOR_FAMILY_NAMES = "Boling"
 FUNDING_ORG = "rubocop-lts"
 OPENCOLLECTIVE_HANDLE = "rubocop-lts"
+KJ_FUNDING_CLOUDROOM_REFERRAL = "https://go.cloudroom.dev/u9f53f181a"
+KETTLE_DEV_DEV = "false"
+VENDOR_GEM_DIR = "{{config_root}}/vendor"
+VENDORED_GEMS = ""
 
 [tools]
 ruby = "4.0.10"
